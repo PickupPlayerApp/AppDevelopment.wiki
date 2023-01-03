@@ -45,8 +45,3 @@
  `· Event Location `
 
  `· Win Loss rate (record) `
-
-## `Kennedys Interpretation of these pages early in production `
-` ![Player sign up](https://www.canva.com/design/DAFLYrDA6y8/FGMl8ROAOAVrUp4CvsUuuw/edit?utm_content=DAFLYrDA6y8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) `
-` ![Coach Sign Up](https://www.canva.com/design/DAFL4_dw8U4/qB9oYTDJTgvARwgPxC_G6w/edit?utm_content=DAFL4_dw8U4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) `
-
