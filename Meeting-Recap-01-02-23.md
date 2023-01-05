@@ -6,4 +6,4 @@
 
 `Going forward Hayden will delegate all work and all hours must be reported to him for approval. He will be informing each and every member what they must be doing weekly, and the time period required for these tasks. ` 
 
-`Alexis suggested we use a software titled "GYRO" Kennedy countered that all the things she requested are on Git.`
+`Alexis suggested we use a software titled "GYRO" Kennedy countered that all the things she requested are on Git. There are conversations regarding the technology we use to communicate and work on the code. `
