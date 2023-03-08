@@ -16,9 +16,9 @@
 `Password- Pickupplayeradmin`
 ### `Twitter Login`
 
-`Username- `
+`Username- Pickupplayerapp`
 
 `Email- pickupplayer@pickupplayer.com`
 
-`Password- `
+`Password- Pickupplayeradmin`
 
